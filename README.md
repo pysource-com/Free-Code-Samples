@@ -1,6 +1,6 @@
 # 🚀 Join the AI Vision Academy
 
-Learn to build professional computer vision solutions. Join the community at [AI Vision Academy](https://pysource.com/ai-vision-academy/).
+Learn to build professional computer vision solutions. Join the community at [AI Vision Academy](https://www.skool.com/ai-vision-academy/).
 
 ---
 
